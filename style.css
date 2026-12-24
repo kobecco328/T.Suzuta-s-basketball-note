@@ -1,0 +1,107 @@
+@charset "UTF-8";
+
+
+
+body {    
+          width:750px;
+          max-width: 1200px;
+	  background-color: #b94047;
+	  margin:0;
+}
+
+header {
+	background-color:#b94047;
+
+	margin: 0;
+}
+#header1 {
+	display: flex;
+}
+
+
+.title {
+  padding: 2px 0  0 40px;
+  background-image:  url(Gold%20and%20White%20Real%20Estate%20Agency%20Logo%20Template%20(48%20%C3%97%2040%20px).jpg);
+  background-repeat: no-repeat;
+  background-position:left top;
+}
+
+h1 {
+	font-size: 36px;
+	padding: 4px;
+	margin: 0;
+	background:#b94047;
+	color: white;
+	font-family: 'Dancing Script', cursive;
+}
+#title-pic {
+	text-align:center;
+	width:100vw;	
+}
+
+#about,
+#career,
+#DVD,
+#contact
+ {
+	margin: 16px;
+	padding: 16px;
+	width: 100vw-32px;
+	background:#b94047;
+	color: white;	
+}
+
+#contents {
+    margin: 16px;
+	padding: 16px;
+	width: 100vw-32px;
+	background: #b94047;
+	color: white;
+}
+footer {
+	text-align:center;
+	color:white;
+}
+
+nav {
+	width: 100%;
+	position: fixed;
+	bottom: 0;
+}
+ul {
+	display: flex;
+	background:white;
+	padding:16px 16px 16px 32px;
+	margin: 0 auto;
+}
+
+ul li {
+	flex: 1 0 auto;
+}
+
+#about p,
+#career p {
+	line-height:1.8;
+}
+
+
+#contents p,
+#DVD p {
+	line-height:2.4;
+}
+
+#DVD p a,
+#contents p a
+ {
+	color:white;
+}
+#contact p a {
+	color: yellow;
+}
+nav ul li {
+		list-style-type:none;
+}
+nav ul li a {
+	font-size: 14px;
+
+}
